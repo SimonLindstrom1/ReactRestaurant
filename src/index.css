@@ -1,0 +1,34 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Smooth font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Set background & text color via global variables */
+body {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+/* Anchor styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Image styles */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Import global styles */
+@import "./assets/styles/global.css";
+@import "./assets/styles/variables.css";

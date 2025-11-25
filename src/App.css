@@ -1,0 +1,47 @@
+/* Make the entire app take the full height of the screen */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+/* App wrapper that allows footer to stick to the bottom */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Content grows to fill space between header and footer */
+.app-content {
+  flex: 1;
+  padding-bottom: 40px;
+}
+
+/* Footer stays at bottom */
+footer {
+  margin-top: auto;
+  width: 100%;
+  padding: 15px 0;
+  background-color: #212529;
+  color: white;
+  text-align: center;
+}
+
+/* Better card shadows */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Improved buttons */
+.btn-lg {
+  font-size: 1.2rem;
+  padding: 14px 32px;
+  border-radius: 10px;
+}
+
+/* General spacing */
+.container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}

@@ -1,0 +1,12 @@
+:root {
+  --primary: #b22222;
+  --primary-dark: #8b1a1a;
+
+  --background: #fafafa;
+  --text: #222;
+
+  --success: #2b8a3e;
+
+  --card-bg: #fff;
+  --border-color: #ddd;
+}
